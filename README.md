@@ -14,7 +14,7 @@ Track your writing sessions, see weekly breakdowns, calculate accumulated totals
 
 
 <div align="center" style="display:flex;flex-direction:column;justify-content:center; align-items:flex-start; flex-wrap: wrap;">
-<img style="flex: 1 1 65%" src="_screenshots/TimeTracker_stopped.png" width=182></img> 
+<img style="flex: 1 1 65%" src="_screenshots/TimeTracker_stopped2.png" width=182></img> 
 <img style="flex: 1 1 35%" src="_screenshots/Editor-Viewer.png" width=800></img>
 	
 </div>
